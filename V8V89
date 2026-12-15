@@ -3193,7 +3193,7 @@ function Library:CreateWindow(userCfg)
         end
         return h
     end
-    panelHeader(dash, "INFORMATION", "DH UI v" .. Library.Version, "layout-dashboard")
+    panelHeader(dash, "INFORMATION", "DEXPS", "layout-dashboard")
 
     -- player card: face, name, id
     local topRow = create("Frame", {
@@ -3290,7 +3290,7 @@ function Library:CreateWindow(userCfg)
     end)
     dashRow(vCard, 120, "DEVICE", device)
     local regV = dashRow(vCard, 148, "COUNTRY", "--")
-    dashRow(vCard, 176, "SCRIPT", "DH UI v" .. Library.Version)
+    dashRow(vCard, 176, "SCRIPT", "DEXPS")
     task.spawn(function()
         local ok, code = pcall(function()
             return LocalizationService:GetCountryRegionForPlayerAsync(lp)
@@ -4336,7 +4336,7 @@ function Library:CreateWindow(userCfg)
             AnchorPoint = Vector2.new(0.5, 0), Position = UDim2.new(0.5, 0, 0, 238), Size = UDim2.fromOffset(LW - 60, 18),
             TextXAlignment = Enum.TextXAlignment.Center, Font = Enum.Font.Gotham, TextSize = 11, ZIndex = 3,
         }, "SubText")
-        label(panel, "DH UI v" .. Library.Version .. (styleName and ("  |  " .. styleName .. " style") or ""), {
+        label(panel, "DEXPS" .. (styleName and ("  |  " .. styleName .. " style") or ""), {
             AnchorPoint = Vector2.new(0.5, 0), Position = UDim2.new(0.5, 0, 0, 272), Size = UDim2.fromOffset(LW - 60, 14),
             TextXAlignment = Enum.TextXAlignment.Center, Font = Enum.Font.Code, TextSize = 10, ZIndex = 3,
             TextTransparency = 0.4,
